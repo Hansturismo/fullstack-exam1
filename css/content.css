@@ -1,0 +1,33 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-image: url(/assets/images/nasa_moon.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgb(3, 4, 9);
+    height: 100%;
+    width: 100%;
+    color: whitesmoke;
+}
+
+.description {
+    display: flex;
+    flex: 1 1 10rem;
+    flex-direction: column;
+    justify-content: space-around;
+    align-self: center;
+    text-align: center;
+    max-height: 50%;
+    max-width: 50%;
+    background-color: rgba(60, 60, 60, 0.502);
+    border-radius: 1rem;
+    border: 1px solid rgba(121, 121, 121, 0.507);
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+.deed-info {
+    align-self: center;
+    background-color: rgba(128, 128, 128, 0.502);
+}
