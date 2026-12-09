@@ -1,0 +1,11 @@
+* {
+    /* Content variables */
+    --content-background: rgba(50, 50, 50, 0.801);
+    --content-border: 1px solid rgba(120, 120, 120, 0.5);
+    --content-border-radius: 1rem;
+
+    /* Font sizes */
+    --font-size-small: 0.8rem;
+    --font-size-medium: 1rem;
+    --font-size-large: 1.5rem;
+}

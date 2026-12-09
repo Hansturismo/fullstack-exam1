@@ -7,9 +7,29 @@ footer {
     flex: 0 0 auto;
     background-color: rgb(3, 4, 9);
     color: whitesmoke;
+    border-top: var(--content-border);
 }
 
 .footer__credit {
-    margin-right: 1rem;
+    margin-right: 0.5rem;
 }
 
+.footer__disclaimer {
+    margin-left: 0.5rem;
+    font-style: italic;
+}
+
+@media (max-width: 800px) {
+    footer {
+        height: 6rem;
+    }
+
+    .footer__disclaimer {
+        font-size: small;
+    }
+
+    .footer__credit {
+        width: 25rem;
+        text-align: right;
+    }
+}
