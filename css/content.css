@@ -3,13 +3,16 @@
     position: relative;
     flex-direction: column;
     justify-content: space-evenly;
+    height: 100%;
+    width: 100%;
+    color: var(--font-white);
+}
+
+.bg {
     background-image: url(/assets/images/nasa_moon.jpg);
     background-position: center bottom -200px;
     background-repeat: no-repeat;
     background-color: rgb(3, 4, 9);
-    height: 100%;
-    width: 100%;
-    color: whitesmoke;
 }
 
 .description {
@@ -28,7 +31,7 @@
         rgba(60, 60, 60, 0.7) 95%,
         rgba(60, 60, 60, 0) 100%
     );
-    font-size: 1.5rem;
+    font-size: var(--font-size-large);
     margin: 1rem;
     gap: 0.5rem;
     padding: 0 1rem 0 1rem;
@@ -45,7 +48,7 @@
     justify-content: center;
     align-self: center;
     align-items: center;
-    font-size: 1.2rem;
+    font-size: var(--font-size-large);
     max-width: 24rem;
     gap: 0.5rem;
     padding: 1rem 2rem;
@@ -64,7 +67,7 @@
 .deed-info a {
     border: 1px solid;
     padding: 0.5rem 1rem;
-    color: white;
+    color: var(--font-white);
     border-radius: 0.5rem;
     background-color: rgb(60, 60, 60);
     text-decoration: none;
@@ -80,32 +83,23 @@
     background-color: rgba(50, 50, 50, 0.502);
 }
 
+.bg-star {
+    position: absolute;
+    width: 50px;
+    pointer-events: none;
+    z-index: 2;
+    transform: scaleX(-1);
+    opacity: 0;
+    top: 0;
+    right: 0;
+    animation: shootingStar 10s ease-in 5s;
+    animation-iteration-count: infinite;
+}
+
 .hide {
     pointer-events: none;
     opacity: 0;
     visibility: hidden;
-}
-
-@media (max-width: 800px) {
-    .content {
-        flex: 1 1 auto;
-        overflow-x: auto;
-        justify-content: space-evenly;
-        /* background-size: cover; */
-        background-position: center bottom -600px;
-    }
-
-    .description {
-        max-width: 450px;
-        min-width: 350px;
-        height: auto;
-        margin: 1rem;
-        gap: 0.5rem;
-        font-size: 1.3rem;
-    }
-
-    .deed-info {
-    }
 }
 
 @keyframes fadeIn {
@@ -115,5 +109,49 @@
 
     100% {
         opacity: 1;
+    }
+}
+
+@keyframes shootingStar {
+    0% {
+        opacity: 0;
+        top: 0;
+        right: 0;
+    }
+    2% {
+        opacity: 0;
+    }
+    18% {
+        opacity: 1;
+    }
+    20% {
+        opacity: 0;
+        top: 1000px;
+        right: 1000px;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 800px) {
+    .content {
+        flex: 1 1 auto;
+        overflow-x: auto;
+        justify-content: space-evenly;
+        background-position: center bottom -600px;
+    }
+
+    .description {
+        max-width: 450px;
+        min-width: 350px;
+        height: auto;
+        margin: 1rem;
+        gap: 0.5rem;
+        font-size: var(--font-size-medium);
+    }
+
+    .deed-info {
+        font-size: var(--font-size-medium);
     }
 }

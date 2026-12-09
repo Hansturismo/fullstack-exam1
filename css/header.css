@@ -7,7 +7,7 @@ header {
     flex: 0 0 auto;
     background: linear-gradient(to bottom, rgb(150, 150, 150) 0%, rgb(30, 30, 30) 20%, rgb(3, 4, 9) 40%);
     background-color: rgb(3, 4, 9);
-    color: whitesmoke;
+    color: var(--font-white);
 }
 
 .navbar {
@@ -18,8 +18,8 @@ header {
 }
 
 .navbar a {
-    font-size: large;
-    color: white;
+    font-size: var(--font-size-large);
+    color: var(--font-white);
 }
 
 .header__logo {
@@ -49,6 +49,6 @@ header {
     }
 
     .navbar a {
-        font-size: medium;
+        font-size: var(--font-size-medium);
     }
 }

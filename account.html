@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="./css/reset.css" rel="stylesheet" />
+        <link href="./css/variables.css" rel="stylesheet" />
+        <link href="./css/fonts.css" rel="stylesheet" />
+        <link href="./css/styles.css" rel="stylesheet" />
+        <link href="./css/header.css" rel="stylesheet" />
+        <link href="./css/content.css" rel="stylesheet" />
+        <link href="./css/order.css" rel="stylesheet" />
+        <link href="./css/footer.css" rel="stylesheet" />
+        <link href="/icons/favicon.ico" rel="icon" type="image/x-icon" />
+        <script src="./js/app.js" defer></script>
+        <title>Lunar LandInc - Account</title>
+    </head>
+    <body>
+        <header>
+            <div class="header__logo">
+                <img src="/assets/icons/moon-svgrepo-com.svg" alt="Lunar Logo" class="logo" />
+                <a href="/index.html">
+                    <h1 class="header__title">LunarLand Inc.</h1>
+                </a>
+            </div>
+            <nav class="navbar" aria-label="Main navigation links">
+                <a href="index.html">Home</a>
+                <a href="deedorder.html">Order</a>
+                <a href="contact.html">Contact</a>
+                <a href="account.html">Account</a>
+            </nav>
+        </header>
+        <main>
+            <div class="content bg order-content">
+                <div class="description">
+                    <p>The account page is currently under construction.</p>
+                    <p>
+                        In the meantime, you can see the details of your order by entering your order ID in the input
+                        below.
+                    </p>
+                    <p>Feel free to contact us if you have any questions regarding your order at</p>
+                    <p class="contact-email">contact@lunarland.com</p>
+                </div>
+                <div class="order-lookup">
+                    <div class="order-lookup__input">
+                        <label for="orderLookupInput">Enter your order ID here</label>
+                        <input type="text" inputmode="numeric" id="orderLookupInput" placeholder="E.g. 676767" />
+                    </div>
+                    <div class="order-lookup__render">
+                        <p>No order with that ID</p>
+                    </div>
+                </div>
+                <!-- <img src="/assets/icons/star-fall-minimalistic-svgrepo-com.svg" alt="falling star" class="bg-star" /> -->
+            </div>
+        </main>
+        <footer>
+            <p class="footer__disclaimer">
+                This website is a student project and the services depicted DOES NOT exist. This page is not affilliated
+                with NASA in any way.
+            </p>
+            <p class="footer__credit">Image credit: NASA</p>
+        </footer>
+    </body>
+</html>

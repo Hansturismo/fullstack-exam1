@@ -17,12 +17,11 @@ button {
     border-radius: 0.5rem;
     border: 1px solid darkgray;
     background-color: gray;
-    color: whitesmoke;
-    font-size: 1.5rem;
+    color: var(--font-white);
+    font-size: var(--font-size-medium);
 }
 
 button:active {
     transform: scale(0.97);
     background-color: rgb(110, 110, 110);
 }
-

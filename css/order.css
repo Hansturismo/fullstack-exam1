@@ -1,0 +1,42 @@
+.order-content {
+    justify-content: start;
+    gap: 2rem;
+}
+
+.order-lookup {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.order-lookup__input {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: var(--content-background);
+    border-radius: 1rem;
+    gap: 0.5rem;
+}
+
+.order-lookup__input input {
+    max-width: 16rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    display: block;
+}
+
+.order-lookup__render {
+    display: flex;
+    flex: 1 1 auto;
+    background-color: var(--content-background);
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.order-lookup__item {
+    max-width: 10rem;
+    border: var(--content-border);
+}
