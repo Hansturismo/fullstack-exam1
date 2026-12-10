@@ -9,8 +9,8 @@
         <link href="./css/styles.css" rel="stylesheet" />
         <link href="./css/header.css" rel="stylesheet" />
         <link href="./css/content.css" rel="stylesheet" />
+        <link href="./css/order.css" rel="stylesheet" />
         <link href="./css/footer.css" rel="stylesheet" />
-        <link rel="icon" type="image/x-icon" href="/icons/favicon.ico" />
         <script src="./js/app.js" defer></script>
         <title>Lunar LandInc - Order</title>
     </head>
@@ -21,14 +21,23 @@
                 <h1 class="header__title">LunarLand Inc.</h1>
             </div>
             <nav class="navbar" aria-label="Main navigation links">
-                <a href="index.html">Plots</a>
-                <a href="index.html">Order</a>
-                <a href="index.html">Contact</a>
-                <a href="index.html">Account</a>
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="deedorder.html" class="active-page" aria-current="page">Order</a>
+                <a href="contact.html" class="navbar__link">Contact</a>
+                <a href="account.html" class="navbar__link">Account</a>
             </nav>
         </header>
         <main>
-            <div class="content bg"></div>
+            <div class="content bg">
+                <div class="deed-grid">
+                    <card class="deed__item">
+                        <h1 class="deed__coordinates"></h1>
+                        <p></p>
+                        <p></p>
+                        
+                    </card>
+                </div>
+            </div>
         </main>
         <footer>
             <p class="footer__disclaimer">

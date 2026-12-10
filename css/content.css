@@ -2,7 +2,7 @@
     display: flex;
     position: relative;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: center;
     height: 100%;
     width: 100%;
     color: var(--font-white);
@@ -60,7 +60,7 @@
         rgba(60, 60, 60, 0.7) 85%,
         rgba(60, 60, 60, 0) 100%
     );
-    animation: fadeIn 1.2s ease-in 1s;
+    animation: fadeIn 0.8s ease-in 0.8s;
     animation-fill-mode: backwards;
 }
 

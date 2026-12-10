@@ -3,15 +3,18 @@
     gap: 2rem;
 }
 
-.order-lookup {
+.order-lookup-wrapper {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    width: 100%;
     gap: 1rem;
+    animation: fadeIn 0.8s ease-in 0.8s;
+    animation-fill-mode: backwards;
 }
 
-.order-lookup__input {
+.order-lookup {
     display: flex;
     flex-direction: column;
     padding: 1rem;
@@ -20,23 +23,29 @@
     gap: 0.5rem;
 }
 
-.order-lookup__input input {
+.order-lookup label {
+    text-align: center;
+}
+
+.order-lookup input {
     max-width: 16rem;
     height: 2rem;
     border-radius: 0.5rem;
     padding: 0.5rem;
     display: block;
+    border: none;
 }
 
 .order-lookup__render {
     display: flex;
     flex: 1 1 auto;
-    background-color: var(--content-background);
     padding: 2rem;
     border-radius: 1rem;
 }
 
 .order-lookup__item {
-    max-width: 10rem;
+    background-color: var(--content-background);
     border: var(--content-border);
+    padding: 1rem;
+    border-radius: 1rem;
 }

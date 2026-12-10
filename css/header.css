@@ -17,9 +17,10 @@ header {
     gap: 1rem;
 }
 
-.navbar a {
+.navbar__link {
     font-size: var(--font-size-large);
     color: var(--font-white);
+    text-decoration: none;
 }
 
 .header__logo {
@@ -31,9 +32,21 @@ header {
     gap: 0.4rem;
 }
 
+.header__logo a {
+    text-decoration: none;
+    color: var(--font-white);
+}
+
 .logo {
     height: auto;
     width: 4rem;
+}
+
+.active-page {
+    font-weight: bold;
+    font-size: var(--font-size-large);
+    color: var(--font-white);
+    text-decoration: underline;
 }
 
 @media (max-width: 800px) {
