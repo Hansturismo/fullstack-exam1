@@ -1,0 +1,17 @@
+.deed-grid {
+    display: grid;
+    justify-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    grid-template-rows: repeat(auto);
+    gap: 1rem;
+    margin: 0 0.5rem;
+}
+
+.deed__item {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: var(--content-background);
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
