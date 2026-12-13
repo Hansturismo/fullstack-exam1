@@ -1,7 +1,7 @@
 .deed-grid {
     display: grid;
     justify-items: center;
-    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     grid-template-rows: repeat(auto);
     gap: 1rem;
     margin: 0 0.5rem;

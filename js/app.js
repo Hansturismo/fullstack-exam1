@@ -1,1 +1,1 @@
-
+renderDeeds(deeds);
