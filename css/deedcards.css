@@ -1,9 +1,9 @@
 .deed-grid {
     display: grid;
     justify-items: center;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     grid-template-rows: repeat(auto);
-    gap: 1rem;
+    gap: 0.5rem;
     margin: 0 0.5rem;
 }
 
@@ -11,6 +11,7 @@
     display: flex;
     flex-direction: column;
     text-align: center;
+    min-width: 200px;
     background-color: var(--content-background);
     padding: 1rem;
     border-radius: 0.5rem;

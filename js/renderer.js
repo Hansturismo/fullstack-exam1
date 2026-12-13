@@ -3,7 +3,7 @@ const deedContainer = document.querySelector(".deed-grid");
 function renderDeeds(array) {
     for (let i = 0; i < array.length; i++) {
         // Creates the card container element
-        const deed = document.createElement("article");
+        const deed = document.createElement("button");
         // Creates the elements to be contained within the card
         const deedID = document.createElement("h1");
         deedID.classList.add("deed__id");
@@ -11,11 +11,11 @@ function renderDeeds(array) {
 
         const deedCoordinatesX = document.createElement("p");
         deedCoordinatesX.classList.add("deed__coordinates");
-        deedCoordinatesX.textContent = array[i].coordinateX;
+        deedCoordinatesX.textContent = "x" + array[i].coordinateX;
 
         const deedCoordinatesY = document.createElement("p");
         deedCoordinatesY.classList.add("deed__coordinates");
-        deedCoordinatesY.textContent = array[i].coordinateY;
+        deedCoordinatesY.textContent = "y"+ array[i].coordinateY;
 
         const deedStatus = document.createElement("p");
         deedStatus.classList.add("deed__status");

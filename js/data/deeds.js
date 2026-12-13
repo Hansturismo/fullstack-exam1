@@ -8,9 +8,7 @@ function generateCoordinates() {
     const coordinates = Math.random() * (max - min) + min;
     return coordinates.toFixed(4);
 }
-function generatePrice() {
-    const min = 999;
-    const max = 67000000;
+function generatePrice(min, max) {
     const price = Math.round(Math.random() * (max - min) + min);
     return "$" + price.toLocaleString("en-US");
 }
@@ -26,7 +24,7 @@ function generateDeeds(min, max) {
             coordinateY: generateCoordinates(),
             coordinateX: generateCoordinates(),
             status: false,
-            price: generatePrice(),
+            price: generatePrice(999, 67000000),
         };
         deeds.push(deedTemplate);
     }
