@@ -1,18 +1,118 @@
-.deed-grid {
+.deed__grid {
     display: grid;
     justify-items: center;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    grid-template-rows: repeat(auto);
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-auto-rows: max-content;
+    max-height: 100%;
+    overflow: auto;
     gap: 0.5rem;
-    margin: 0 0.5rem;
+    margin: 0.5rem;
+    width: 60%;
+    background-color: var(--content-background);
+    border-radius: 0.5rem;
+    padding: 1rem;
 }
 
 .deed__item {
     display: flex;
     flex-direction: column;
     text-align: center;
-    min-width: 200px;
+    min-width: 280px;
     background-color: var(--content-background);
-    padding: 1rem;
+    padding: 1rem 0.5rem;
     border-radius: 0.5rem;
+    font-size: var(--font-size-large);
+}
+
+.deed__description {
+    width: 30%;
+    height: auto;
+    margin: 0.5rem;
+    background-color: var(--content-background);
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: var(--font-size-large);
+}
+
+.deed__description ol {
+    margin: 0 0 0 1.5rem;
+}
+
+.deed__order-modal {
+    max-height: 100vh;
+    max-width: 100vw;
+    /* height: 50%;
+    width: 50%; */
+    justify-self: center;
+    align-self: center;
+    align-items: center;
+    background-color: rgb(50, 50, 50);
+    color: var(--font-white);
+    border: 2px solid gray;
+    border-radius: 1rem;
+    padding: 3rem 2rem;
+    gap: 1rem;
+}
+.deed__order-modal[open] {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.deed__order-modal::backdrop {
+    background-color: var(--content-background);
+}
+
+.deed__order-modal button {
+    max-height: 2rem;
+}
+
+.deed__button--close-modal {
+    position: absolute;
+    bottom: 1rem;
+}
+
+.deed__order-form fieldset {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border: 1px solid gray;
+    border-radius: 1rem;
+}
+
+.deed__selected-item {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    min-width: 280px;
+    background-color: var(--content-background);
+    padding: 1rem 0.5rem;
+    border-radius: 0.5rem;
+    font-size: var(--font-size-large);
+}
+
+.deed__selected-item fieldset {
+    border: 1px solid gray;
+}
+
+@media (max-width: 800px) {
+    .deed__grid {
+        width: 95%;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .deed__description {
+        width: 95%;
+        font-size: var(--font-size-small);
+    }
+
+    .deed__item {
+        min-width: 180px;
+        font-size: var(--font-size-small);
+    }
+
+    .deed__order-modal[open] {
+        width: 95%;
+        flex-direction: column;
+    }
 }

@@ -8,6 +8,12 @@
     color: var(--font-white);
 }
 
+.content--row {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
 .bg {
     background-image: url(/assets/images/nasa_moon.jpg);
     background-position: center bottom -200px;
@@ -153,5 +159,10 @@
 
     .deed-info {
         font-size: var(--font-size-medium);
+    }
+
+    .content--row {
+        flex-direction: column;
+        justify-content: start;
     }
 }
