@@ -67,31 +67,61 @@ function renderDeeds(array) {
     }
 }
 
-function renderSelectedDeedInModal(array) {
+
+// Reusing alot of the same DOM manipulation code from the renderDeeds() function, but appending the passed object instead.
+function renderSelectedDeedInModal(object) {
     const deed = document.createElement("fieldset");
     const deedLabel = document.createElement("legend");
-    deedLabel.textContent = "Selected deed";
-    const deedID = document.createElement("h1");
-    deedID.classList.add("deed__id");
-    deedID.textContent = array.id;
+    deedLabel.textContent = "Selected Deed";
+    const deedList = document.createElement("dl");
+    // Wrapper for deed ID and deedID element
+    const deedIDWrapper = document.createElement("div");
+    deedIDWrapper.classList.add("deed__id");
+    const deedID = document.createElement("dt");
+    deedID.textContent = "Deed ID:";
+    const deedIDValue = document.createElement("dd");
+    deedIDValue.textContent = object.id;
+    deedIDWrapper.append(deedID, deedIDValue);
 
-    const deedCoordinatesX = document.createElement("p");
-    deedCoordinatesX.classList.add("deed__coordinates");
-    deedCoordinatesX.textContent = "x" + array.coordinateX;
+    // Wrapper for deed coordinates X
+    const coordinatesWrapperX = document.createElement("div");
+    coordinatesWrapperX.classList.add("deed__coordinatesX");
+    const deedCoordinatesX = document.createElement("dt");
+    deedCoordinatesX.textContent = "Latitude X:";
+    const deedCoordinatesXValue = document.createElement("dd");
+    deedCoordinatesXValue.textContent = object.coordinateX;
+    // Wrapper for deed coordinates Y
+    const coordinatesWrapperY = document.createElement("div");
+    coordinatesWrapperX.classList.add("deed__coordinatesY");
+    const deedCoordinatesY = document.createElement("dt");
+    deedCoordinatesY.textContent = "Longitude Y:";
+    const deedCoordinatesYValue = document.createElement("dd");
+    deedCoordinatesYValue.textContent = object.coordinateY;
+    coordinatesWrapperX.append(deedCoordinatesX, deedCoordinatesXValue);
+    coordinatesWrapperY.append(deedCoordinatesY, deedCoordinatesYValue);
 
-    const deedCoordinatesY = document.createElement("p");
-    deedCoordinatesY.classList.add("deed__coordinates");
-    deedCoordinatesY.textContent = "y" + array.coordinateY;
+    // Wrapper for deed status - NOT FINISHED - Status shouldn't be a direct boolean
+    const deedStatusWrapper = document.createElement("div");
+    deedStatusWrapper.classList.add("deed__status");
+    const deedStatus = document.createElement("dt");
+    deedStatus.textContent = "Status:";
+    const deedStatusValue = document.createElement("dt");
+    deedStatusValue.textContent = object.status;
+    deedStatusWrapper.append(deedStatus, deedStatusValue);
 
-    const deedStatus = document.createElement("p");
-    deedStatus.classList.add("deed__status");
-    deedStatus.textContent = array.status;
+    // Wrapper for deed price
+    const deedPriceWrapper = document.createElement("div");
+    deedPriceWrapper.classList.add("deed__price");
+    const deedPrice = document.createElement("dt");
+    deedPrice.textContent = "Cost:";
+    const deedPriceValue = document.createElement("dd");
+    deedPriceValue.textContent = object.price;
+    deedPriceWrapper.append(deedPrice, deedPriceValue);
 
-    const deedPrice = document.createElement("p");
-    deedPrice.classList.add("deed__price");
-    deedPrice.textContent = array.price;
-
-    deed.append(deedLabel, deedID, deedCoordinatesX, deedCoordinatesY, deedStatus, deedPrice);
+    // Appends all the wrappers and their content to the deed element in the modal
+    deedList.append(deedIDWrapper, coordinatesWrapperX, coordinatesWrapperY, deedStatusWrapper, deedPriceWrapper);
+    deedList.classList.add("deed__details");
     deed.classList.add("deed__item");
+    deed.append(deedLabel, deedList);
     selectedDeedContainer.append(deed);
 }
