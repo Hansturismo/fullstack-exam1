@@ -33,6 +33,6 @@ function generateDeeds(min, max) {
     console.log(deeds);
 }
 
-generateDeeds(8, 21);
+generateDeeds(8, 17);
 
 // console.log(generateCoordinates());

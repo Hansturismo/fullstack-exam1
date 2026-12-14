@@ -24,6 +24,12 @@
     font-size: var(--font-size-large);
 }
 
+.deed__details div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
 .deed__description {
     width: 30%;
     height: auto;
@@ -45,7 +51,7 @@
     width: 50%; */
     justify-self: center;
     align-self: center;
-    align-items: center;
+    align-items: start;
     background-color: rgb(50, 50, 50);
     color: var(--font-white);
     border: 2px solid gray;
@@ -78,21 +84,21 @@
     padding: 1rem;
     border: 1px solid gray;
     border-radius: 1rem;
+    font-size: var(--font-size-large);
 }
 
 .deed__selected-item {
     display: flex;
     flex-direction: column;
-    text-align: center;
     min-width: 280px;
     background-color: var(--content-background);
-    padding: 1rem 0.5rem;
-    border-radius: 0.5rem;
+    padding: 0 0.5rem;
     font-size: var(--font-size-large);
 }
 
 .deed__selected-item fieldset {
     border: 1px solid gray;
+    border-radius: 1rem;
 }
 
 @media (max-width: 800px) {
