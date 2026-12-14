@@ -8,7 +8,7 @@ function renderDeeds(array) {
         // Creates the card container element which is a button in this case
         const deed = document.createElement("button");
         deed.addEventListener("click", () => {
-            selectedDeedContainer.innerHTML = "";
+            selectedDeedContainer.textContent = "";
             deedOrderDialog.showModal();
             selectedDeed = array[i];
             renderSelectedDeedInModal(selectedDeed);
@@ -66,7 +66,6 @@ function renderDeeds(array) {
         deedContainer.append(deed);
     }
 }
-
 
 // Reusing alot of the same DOM manipulation code from the renderDeeds() function, but appending the passed object instead.
 function renderSelectedDeedInModal(object) {

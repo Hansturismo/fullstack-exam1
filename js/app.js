@@ -1,4 +1,4 @@
-const closeOrderDialog = document.querySelector(".deed__button--close-modal");
+const closeOrderDialog = document.querySelector(".form__button--close-modal");
 
 closeOrderDialog.addEventListener("click", () => {
     deedOrderDialog.close();
