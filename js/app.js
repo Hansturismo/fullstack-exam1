@@ -7,6 +7,4 @@ closeOrderDialog.addEventListener("click", () => {
 
 renderDeeds(deeds);
 
-function generateOrderID() {
-    
-}
+

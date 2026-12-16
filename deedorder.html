@@ -13,6 +13,9 @@
         <link href="./css/order.css" rel="stylesheet" />
         <link href="./css/footer.css" rel="stylesheet" />
         <script src="./js/data/deeds.js" defer></script>
+        <script src="./js/data/orders.js" defer></script>
+        <script src="./js/utils/deedGenerator.js" defer></script>
+        <script src="./js/utils/orderGenerator.js" defer></script>
         <script src="./js/renderer.js" defer></script>
         <script src="./js/app.js" defer></script>
         <title>Lunar LandInc - Order</title>
@@ -52,20 +55,37 @@
                     <fieldset class="form__personal">
                         <legend>Personal Information</legend>
                         <label for="firstName">First name:</label>
-                        <input type="text" class="form-input" id="firstName" />
+                        <input type="text" class="form-input" id="firstName" name="firstName" placeholder="John" />
                         <label for="lastName">Last name:</label>
-                        <input type="text" class="form-input" id="lastName" />
-                        <label for="email">Email address:</label>
-                        <input type="email" class="form-input" id="emailAddress" />
+                        <input type="text" class="form-input" id="lastName" name="lastName" placeholder="Doe"/>
+                        <label for="emailAddress">Email address:</label>
+                        <input type="email" class="form-input" id="emailAddress" name="email" placeholder="your@email.com"/>
                     </fieldset>
                     <fieldset>
                         <legend>Invoice Address</legend>
+                        <p>! Only available to select countries !</p>
+                        <label for="country">Country:</label>
+                        <select id="country" name="country">
+                            <option selected disabled>Select a country</option>
+                            <option value="United States">USA</option>
+                            <option value="norway">Norway</option>
+                            <option value="england">England</option>
+                            <option value="sweden">Sweden</option>
+                            <option value="finland">Finland</option>
+                        </select>
+                        <!-- <input type="text" class="form-input" id="country" name="country" /> -->
                         <label for="streetName">Street Name:</label>
-                        <input type="text" class="form-input" id="streetName">
+                        <input type="text" class="form-input" id="streetName" name="streetName" />
                         <label for="streetNumber">Street Number:</label>
-                        <input type="text" class="form-input" inputmode="numeric" id="streetNumber">
+                        <input
+                            type="text"
+                            class="form-input"
+                            inputmode="numeric"
+                            id="streetNumber"
+                            name="streetNumber"
+                        />
                         <label for="postCode">Postal Code:</label>
-                        <input type="number" inputmode="numeric" id="postCode">
+                        <input type="number" inputmode="numeric" id="postCode" name="postCode" />
                     </fieldset>
                     <fieldset class="form__payment">
                         <legend>Payment Options</legend>
