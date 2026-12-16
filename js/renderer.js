@@ -1,4 +1,4 @@
-const deedContainer = document.querySelector(".deed__grid");
+
 const deedOrderDialog = document.querySelector(".deed__order-modal");
 const selectedDeedContainer = document.querySelector(".deed__selected-item");
 const closeOrderDialog = document.querySelector(".form__button--close-modal");
@@ -165,14 +165,4 @@ function renderOrderAfterSubmit(order) {
     );
 }
 
-if (localStorage.getItem("confirmationKey")) {
-    orderConfirmedModal.showModal();
-    const orders = JSON.parse(localStorage.getItem("currentOrders"));
-    const confirmationID = JSON.parse(localStorage.getItem("confirmationKey"));
-    const order = orders.find((item) => item.orderID === confirmationID);
 
-    renderOrderAfterSubmit(order);
-    localStorage.removeItem("confirmationKey");
-}
-
-renderDeeds(deeds);

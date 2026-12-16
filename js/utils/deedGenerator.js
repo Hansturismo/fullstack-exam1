@@ -30,4 +30,4 @@ function generateDeeds(min, max) {
     }
 }
 
-generateDeeds(8, 17);
+

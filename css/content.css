@@ -145,7 +145,7 @@
     .content {
         flex: 1 1 auto;
         overflow-x: auto;
-        justify-content: space-evenly;
+        /* justify-content: center; */
         background-position: center bottom -600px;
     }
 
