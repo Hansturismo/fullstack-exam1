@@ -17,8 +17,24 @@ lookupForm.addEventListener("submit", (e) => {
         customer.textContent = `Customer: ${order.customerInfo.firstName} ${order.customerInfo.lastName}`;
         const id = document.createElement("p");
         id.textContent = `Order ID: ${order.orderID}`;
+        const deedID = document.createElement("p");
+        deedID.textContent = `Deed ID: ${order.deed.id}`;
+        const deedLatitude = document.createElement("p");
+        deedLatitude.textContent = `Latitude X: ${order.deed.coordinateX}`;
+        const deedLongitude = document.createElement("p");
+        deedLongitude.textContent = `Longitude Y: ${order.deed.coordinateY}`;
+        const deedPrice = document.createElement("p");
+        deedPrice.textContent = `Price: $${order.deed.price.toLocaleString()}`;
 
-        orderLookupResult.append(heading, customer, id);
+        orderLookupResult.append(
+            heading,
+            customer,
+            id,
+            deedID,
+            deedLongitude,
+            deedLatitude,
+            deedPrice,
+        );
     } else {
         orderLookupResult.textContent = "No order found with that ID.";
     }
