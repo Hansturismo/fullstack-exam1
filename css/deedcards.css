@@ -56,7 +56,7 @@
     color: var(--font-white);
     border: 2px solid gray;
     border-radius: 1rem;
-    padding: 3rem 2rem;
+    padding: 2rem 2rem;
     gap: 1rem;
 }
 .deed__order-modal[open] {
@@ -73,9 +73,17 @@
     max-height: 2rem;
 }
 
+.form__button--submit-form {
+    position: absolute;
+}
+
 .form__button--close-modal {
     position: absolute;
     bottom: 1rem;
+}
+
+.deed__order-form {
+    border-top: 2px solid gray;
 }
 
 .deed__order-form fieldset {
@@ -123,7 +131,6 @@
     }
 
     .deed__order-modal[open] {
-        width: 95%;
         flex-direction: column;
         justify-content: center;
         align-items: center;

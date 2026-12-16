@@ -124,3 +124,5 @@ function renderSelectedDeedInModal(object) {
     deed.append(deedLabel, deedList);
     selectedDeedContainer.append(deed);
 }
+
+

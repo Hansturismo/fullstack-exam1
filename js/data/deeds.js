@@ -1,4 +1,4 @@
-// Initialize deed array
+// Initialize a deed array, automatically populated from generateDeeds
 const deeds = [];
 
 // Generates random coordinates with 4 decimal. This isn't accurate at all, but works for an imaginary website.
