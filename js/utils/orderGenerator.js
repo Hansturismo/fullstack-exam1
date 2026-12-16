@@ -1,5 +1,7 @@
 const orderForm = document.querySelector(".deed__order-form");
 
+if ()
+
 // Generates an order and orderID based on the selected deed and the information filled out in the form.
 // Also creates a key that'll make sure the user gets a confirmation modal popup after submitting the form.
 orderForm.addEventListener("submit", (e) => {

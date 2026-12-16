@@ -3,6 +3,8 @@ const deedOrderDialog = document.querySelector(".deed__order-modal");
 const selectedDeedContainer = document.querySelector(".deed__selected-item");
 const closeOrderDialog = document.querySelector(".form__button--close-modal");
 const submitOrder = document.querySelector(".form__button--submit-form");
+const orderConfirmed = document.querySelector(".order-confirmed-modal");
+const orderConfirmedContent = document.querySelector(".order-confirmed__content");
 
 closeOrderDialog.addEventListener("click", () => {
     deedOrderDialog.close();
@@ -131,9 +133,14 @@ function renderSelectedDeedInModal(object) {
     selectedDeedContainer.append(deed);
 }
 
-function renderOrderAfterSubmit(order) {
-    
-}
+function renderOrderAfterSubmit() {
+    const orderConfirmedGreeting = document.createElement("h2");
+    orderConfirmedGreeting.textContent = `Thanks for your order, ${order.customerInfo.firstName}`;
+    const orderConfirmedOrderID = document.createElement("p");
+    orderConfirmedOrderID.textContent = `Heres your order ID: ${order.orderID}`;
+    orderConfirmedContent.append(orderConfirmedGreeting, orderConfirmedOrderID);
 
+    orderConfirmed.showModal();
+}
 
 renderDeeds(deeds);
