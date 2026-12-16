@@ -40,13 +40,27 @@
                     <p>Feel free to contact us if you have any questions regarding your order at</p>
                     <p class="contact-email">contact@lunarland.com</p>
                 </div>
-                <div class="order-lookup-wrapper">
-                    <div class="order-lookup">
-                        <label for="orderLookupInput">Enter your order ID here</label>
-                        <input type="text" inputmode="numeric" id="orderLookupInput" placeholder="E.g. 676767" />
-                        <div class="order-lookup__render">
-                            <p class="order-lookup__item">No order with that ID</p>
-                        </div>
+                <div class="order-lookup__wrapper">
+                    <form action="submit" class="order-lookup">
+                        <label for="orderLookupID">Enter your order ID here</label>
+                        <input
+                            type="text"
+                            inputmode="numeric"
+                            id="orderLookupIDInput"
+                            name="orderLookupID"
+                            placeholder="E.g. 676767"
+                        />
+                        <label for="orderLookupEmail">Email you used when ordering:</label>
+                        <input
+                            type="text"
+                            inputmode="email"
+                            id="orderLookupEmailInput"
+                            name="orderLookupEmail"
+                            placeholder="E.g. john@doe.com"
+                        />
+                    </form>
+                    <div class="order-lookup__render">
+                        <p class="order-lookup__item">No order with that ID</p>
                     </div>
                 </div>
             </div>

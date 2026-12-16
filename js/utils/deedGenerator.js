@@ -7,7 +7,8 @@ function generateCoordinates() {
     return coordinates.toFixed(4);
 }
 
-// Generates a random numeric value and returns that as a formatted price
+// Generates a random numeric value between two variables,
+// and returns that as a formatted price
 function generatePrice(min, max) {
     const price = Math.round(Math.random() * (max - min) + min);
     return "$" + price.toLocaleString("en-US");
@@ -16,19 +17,17 @@ function generatePrice(min, max) {
 function generateDeeds(min, max) {
     // We need to define how many deeds should be generated.
     const amountOfDeeds = Math.floor(Math.random() * (max - min)) + min;
-    console.log(`Generating ${amountOfDeeds} deeds`);
     // Loop to create the objects and at the end, push these to the array that should be renderered
     for (let i = 0; i < amountOfDeeds; i++) {
-        const deedTemplate = {
+        const deed = {
             id: crypto.randomUUID().slice(0, 8),
             coordinateY: generateCoordinates(),
             coordinateX: generateCoordinates(),
             status: "n/a",
             price: generatePrice(999, 67000000),
         };
-        deeds.push(deedTemplate);
+        deeds.push(deed);
     }
-    console.log(deeds);
 }
 
 generateDeeds(8, 17);

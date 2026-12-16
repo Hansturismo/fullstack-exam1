@@ -1,6 +1,12 @@
 const deedContainer = document.querySelector(".deed__grid");
 const deedOrderDialog = document.querySelector(".deed__order-modal");
 const selectedDeedContainer = document.querySelector(".deed__selected-item");
+const closeOrderDialog = document.querySelector(".form__button--close-modal");
+const submitOrder = document.querySelector(".form__button--submit-form");
+
+closeOrderDialog.addEventListener("click", () => {
+    deedOrderDialog.close();
+});
 let selectedDeed;
 
 function renderDeeds(array) {
@@ -125,4 +131,9 @@ function renderSelectedDeedInModal(object) {
     selectedDeedContainer.append(deed);
 }
 
+function renderOrderAfterSubmit(order) {
+    
+}
 
+
+renderDeeds(deeds);

@@ -55,17 +55,39 @@
                     <fieldset class="form__personal">
                         <legend>Personal Information</legend>
                         <label for="firstName">First name:</label>
-                        <input type="text" class="form-input" id="firstName" name="firstName" placeholder="John" />
+                        <input
+                            type="text"
+                            class="form-input"
+                            id="firstName"
+                            name="firstName"
+                            placeholder="John"
+                            required
+                        />
                         <label for="lastName">Last name:</label>
-                        <input type="text" class="form-input" id="lastName" name="lastName" placeholder="Doe"/>
+                        <input
+                            type="text"
+                            class="form-input"
+                            id="lastName"
+                            name="lastName"
+                            placeholder="Doe"
+                            required
+                        />
                         <label for="emailAddress">Email address:</label>
-                        <input type="email" class="form-input" id="emailAddress" name="email" placeholder="your@email.com"/>
+                        <input
+                            type="email"
+                            inputmode="email"
+                            class="form-input"
+                            id="emailAddress"
+                            name="emailAddress"
+                            placeholder="your@email.com"
+                            required
+                        />
                     </fieldset>
-                    <fieldset>
+                    <fieldset class="form__invoice-address">
                         <legend>Invoice Address</legend>
-                        <p>! Only available to select countries !</p>
-                        <label for="country">Country:</label>
-                        <select id="country" name="country">
+                        <p class="form__availability-disclaimer">! Only available to select countries !</p>
+                        <label for="countrySelect">Country:</label>
+                        <select id="countrySelect" name="country" autocomplete="country-name" required>
                             <option selected disabled>Select a country</option>
                             <option value="United States">USA</option>
                             <option value="norway">Norway</option>
@@ -73,9 +95,8 @@
                             <option value="sweden">Sweden</option>
                             <option value="finland">Finland</option>
                         </select>
-                        <!-- <input type="text" class="form-input" id="country" name="country" /> -->
                         <label for="streetName">Street Name:</label>
-                        <input type="text" class="form-input" id="streetName" name="streetName" />
+                        <input type="text" class="form-input" id="streetName" name="streetName" required />
                         <label for="streetNumber">Street Number:</label>
                         <input
                             type="text"
@@ -83,6 +104,7 @@
                             inputmode="numeric"
                             id="streetNumber"
                             name="streetNumber"
+                            required
                         />
                         <label for="postCode">Postal Code:</label>
                         <input type="number" inputmode="numeric" id="postCode" name="postCode" />
@@ -90,7 +112,7 @@
                     <fieldset class="form__payment">
                         <legend>Payment Options</legend>
                         <label for="radioVipps">
-                            <input type="radio" id="radioVipps" name="paymentOption" />
+                            <input type="radio" id="radioVipps" name="paymentOption" required />
                             <img
                                 src="/assets/icons/vippsPaymark.svg"
                                 class="form__payment-icon"
@@ -118,6 +140,13 @@
                     <button type="submit" class="form__button--submit-form" id="submitOrder">Submit order</button>
                     <button type="reset" class="form__button--close-modal" id="closeOrderModal">Cancel</button>
                 </form>
+            </dialog>
+            <dialog class="order-confirmed-modal">
+                <div class="order-confirmed__content">
+                    <h2>Thanks for the order, NAME</h2>
+                    <p>Confirmation of order has been sent to your email.</p>
+                    <p>INSERT ORDER NUMBER is your order number.</p>
+                </div>
             </dialog>
         </main>
         <footer>
