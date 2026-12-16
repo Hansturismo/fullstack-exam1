@@ -24,7 +24,7 @@ lookupForm.addEventListener("submit", (e) => {
         const deedLongitude = document.createElement("p");
         deedLongitude.textContent = `Longitude Y: ${order.deed.coordinateY}`;
         const deedPrice = document.createElement("p");
-        deedPrice.textContent = `Price: $${order.deed.price.toLocaleString()}`;
+        deedPrice.textContent = `Price: ${order.deed.price.toLocaleString()}`;
 
         orderLookupResult.append(
             heading,

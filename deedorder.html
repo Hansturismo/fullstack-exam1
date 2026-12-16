@@ -23,12 +23,18 @@
     <body>
         <header>
             <div class="header__logo">
-                <img src="/assets/icons/moon-svgrepo-com.svg" alt="Lunar Logo" class="logo" />
+                <img
+                    src="/assets/icons/moon-svgrepo-com.svg"
+                    alt="Lunar Logo"
+                    class="logo"
+                />
                 <h1 class="header__title">LunarLand Inc.</h1>
             </div>
             <nav class="navbar" aria-label="Main navigation links">
                 <a href="index.html" class="navbar__link">Home</a>
-                <a href="deedorder.html" class="active-page" aria-current="page">Order</a>
+                <a href="deedorder.html" class="active-page" aria-current="page"
+                    >Order</a
+                >
                 <a href="contact.html" class="navbar__link">Contact</a>
                 <a href="account.html" class="navbar__link">Account</a>
             </nav>
@@ -38,10 +44,16 @@
                 <div class="deed__description">
                     <h2>How it works</h2>
                     <ol>
-                        <li>Click the deed you'd like, as long as it's available.</li>
+                        <li>
+                            Click the deed you'd like, as long as it's
+                            available.
+                        </li>
                         <li>Fill out the order form.</li>
                         <li>Pay with Visa, Mastercard or Vipps.</li>
-                        <li>Order confirmation will be displayed <b>and</b> sent to your mail address</li>
+                        <li>
+                            Order confirmation will be displayed after a
+                            successful order.
+                        </li>
                     </ol>
                 </div>
                 <!-- Grid to populate with deeds -->
@@ -85,10 +97,19 @@
                     </fieldset>
                     <fieldset class="form__invoice-address">
                         <legend>Invoice Address</legend>
-                        <p class="form__availability-disclaimer">! Only available to select countries !</p>
+                        <p class="form__availability-disclaimer">
+                            ! Only available to select countries !
+                        </p>
                         <label for="countrySelect">Country:</label>
-                        <select id="countrySelect" name="country" autocomplete="country-name" required>
-                            <option selected disabled>Select a country</option>
+                        <select
+                            id="countrySelect"
+                            name="country"
+                            autocomplete="country-name"
+                            required
+                        >
+                            <option value="" selected disabled>
+                                Select a country
+                            </option>
                             <option value="United States">USA</option>
                             <option value="norway">Norway</option>
                             <option value="england">England</option>
@@ -96,7 +117,13 @@
                             <option value="finland">Finland</option>
                         </select>
                         <label for="streetName">Street Name:</label>
-                        <input type="text" class="form-input" id="streetName" name="streetName" required />
+                        <input
+                            type="text"
+                            class="form-input"
+                            id="streetName"
+                            name="streetName"
+                            required
+                        />
                         <label for="streetNumber">Street Number:</label>
                         <input
                             type="text"
@@ -107,12 +134,22 @@
                             required
                         />
                         <label for="postCode">Postal Code:</label>
-                        <input type="number" inputmode="numeric" id="postCode" name="postCode" />
+                        <input
+                            type="number"
+                            inputmode="numeric"
+                            id="postCode"
+                            name="postCode"
+                        />
                     </fieldset>
                     <fieldset class="form__payment">
                         <legend>Payment Options</legend>
                         <label for="radioVipps">
-                            <input type="radio" id="radioVipps" name="paymentOption" required />
+                            <input
+                                type="radio"
+                                id="radioVipps"
+                                name="paymentOption"
+                                required
+                            />
                             <img
                                 src="/assets/icons/vippsPaymark.svg"
                                 class="form__payment-icon"
@@ -122,34 +159,57 @@
                         >
 
                         <label for="radioMastercard">
-                            <input type="radio" id="radioMastercard" name="paymentOption" />
-                            <img src="/assets/icons/visaPaymark.svg" class="form__payment-icon" title="Vipps payment" />
+                            <input
+                                type="radio"
+                                id="radioMastercard"
+                                name="paymentOption"
+                            />
+                            <img
+                                src="/assets/icons/mastercardPaymark.svg"
+                                class="form__payment-icon"
+                                title="Mastercard payment"
+                            />
                             Mastercard
                         </label>
 
                         <label for="radioVisa">
-                            <input type="radio" id="radioVisa" name="paymentOption" />
+                            <input
+                                type="radio"
+                                id="radioVisa"
+                                name="paymentOption"
+                            />
                             <img
-                                src="/assets/icons/mastercardPaymark.svg"
+                                src="/assets/icons/visaPaymark.svg"
                                 class="form__payment-icon"
-                                title="Vipps payment"
+                                title="Visa payment"
                             />
                             Visa
                         </label>
                     </fieldset>
-                    <button type="submit" class="form__button--submit-form" id="submitOrder">Submit order</button>
-                    <button type="reset" class="form__button--close-modal" id="closeOrderModal">Cancel</button>
+                    <button
+                        type="submit"
+                        class="form__button--submit-form"
+                        id="submitOrder"
+                    >
+                        Submit order
+                    </button>
+                    <button
+                        type="reset"
+                        class="form__button--close-modal"
+                        id="closeOrderModal"
+                    >
+                        Cancel
+                    </button>
                 </form>
             </dialog>
             <dialog class="order-confirmed-modal">
-                <div class="order-confirmed__content">
-                </div>
+                <div class="order-confirmed__content"></div>
             </dialog>
         </main>
         <footer>
             <p class="footer__disclaimer">
-                This website is a student project and the services depicted DOES NOT exist. This page is not affilliated
-                with NASA in any way.
+                This website is a student project and the services depicted DOES
+                NOT exist. This page is not affilliated with NASA in any way.
             </p>
             <p class="footer__credit">Image credit: NASA</p>
         </footer>

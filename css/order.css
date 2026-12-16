@@ -3,17 +3,6 @@
     gap: 0.5rem;
 }
 
-.order-lookup-wrapper {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    gap: 1rem;
-    animation: fadeIn 0.8s ease-in 0.8s;
-    animation-fill-mode: backwards;
-}
-
 .order-lookup {
     display: flex;
     flex-direction: column;
@@ -43,6 +32,8 @@
     background-color: var(--content-background);
     border-radius: 1rem;
     gap: 0.5rem;
+    animation: fadeIn 0.8s ease-in 0.8s;
+    animation-fill-mode: backwards;
 }
 
 .order-lookup__render {
