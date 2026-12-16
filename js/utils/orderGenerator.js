@@ -1,6 +1,6 @@
 const orderForm = document.querySelector(".deed__order-form");
 
-if ()
+
 
 // Generates an order and orderID based on the selected deed and the information filled out in the form.
 // Also creates a key that'll make sure the user gets a confirmation modal popup after submitting the form.
@@ -9,8 +9,8 @@ orderForm.addEventListener("submit", (e) => {
     const formData = new FormData(orderForm);
     const newOrder = generateOrderObject(formData);
     orders.push(newOrder);
-    localStorage.setItem("currentOrders", JSON.stringify(orders))
-    localStorage.setItem("confirmationKey", JSON.stringify(newOrder.orderID))
+    localStorage.setItem("currentOrders", JSON.stringify(orders));
+    localStorage.setItem("confirmationKey", JSON.stringify(newOrder.orderID));
     location.reload();
 });
 
@@ -19,7 +19,7 @@ orderForm.addEventListener("submit", (e) => {
 function generateOrderObject(formData) {
     let order = {
         orderID: generateOrderID(),
-        deed: {...selectedDeed},
+        deed: { ...selectedDeed },
         customerInfo: Object.fromEntries(formData),
     };
     return order;

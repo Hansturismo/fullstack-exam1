@@ -11,13 +11,20 @@
         <link href="./css/content.css" rel="stylesheet" />
         <link href="./css/order.css" rel="stylesheet" />
         <link href="./css/footer.css" rel="stylesheet" />
+        <script src="./js/utils/orderLookup.js" defer></script>
+        <script src="./js/data/deeds.js" defer></script>
+        <script src="./js/data/orders.js" defer></script>
         <script src="./js/app.js" defer></script>
         <title>Lunar LandInc - Account</title>
     </head>
     <body>
         <header>
             <div class="header__logo">
-                <img src="/assets/icons/moon-svgrepo-com.svg" alt="Lunar Logo" class="logo" />
+                <img
+                    src="/assets/icons/moon-svgrepo-com.svg"
+                    alt="Lunar Logo"
+                    class="logo"
+                />
                 <a href="/index.html">
                     <h1 class="header__title">LunarLand Inc.</h1>
                 </a>
@@ -26,7 +33,9 @@
                 <a href="index.html" class="navbar__link">Home</a>
                 <a href="deedorder.html" class="navbar__link">Order</a>
                 <a href="contact.html" class="navbar__link">Contact</a>
-                <a href="account.html" class="active-page" aria-current="page">Account</a>
+                <a href="account.html" class="active-page" aria-current="page"
+                    >Account</a
+                >
             </nav>
         </header>
         <main>
@@ -34,29 +43,26 @@
                 <div class="description">
                     <p>The account page is currently under construction.</p>
                     <p>
-                        In the meantime, you can see the details of your order by entering your order ID in the input
-                        below.
+                        In the meantime, you can see the details of your order
+                        by entering your order ID in the input below.
                     </p>
-                    <p>Feel free to contact us if you have any questions regarding your order at</p>
+                    <p>
+                        Feel free to contact us if you have any questions
+                        regarding your order at
+                    </p>
                     <p class="contact-email">contact@lunarland.com</p>
                 </div>
                 <div class="order-lookup__wrapper">
-                    <form action="submit" class="order-lookup">
-                        <label for="orderLookupID">Enter your order ID here</label>
+                    <form class="order-lookup">
+                        <label for="orderLookupIDInput"
+                            >Enter your order ID here</label
+                        >
                         <input
                             type="text"
                             inputmode="numeric"
                             id="orderLookupIDInput"
                             name="orderLookupID"
                             placeholder="E.g. 676767"
-                        />
-                        <label for="orderLookupEmail">Email you used when ordering:</label>
-                        <input
-                            type="text"
-                            inputmode="email"
-                            id="orderLookupEmailInput"
-                            name="orderLookupEmail"
-                            placeholder="E.g. john@doe.com"
                         />
                     </form>
                     <div class="order-lookup__render">
@@ -67,8 +73,8 @@
         </main>
         <footer>
             <p class="footer__disclaimer">
-                This website is a student project and the services depicted DOES NOT exist. This page is not affilliated
-                with NASA in any way.
+                This website is a student project and the services depicted DOES
+                NOT exist. This page is not affilliated with NASA in any way.
             </p>
             <p class="footer__credit">Image credit: NASA</p>
         </footer>

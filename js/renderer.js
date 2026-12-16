@@ -3,8 +3,10 @@ const deedOrderDialog = document.querySelector(".deed__order-modal");
 const selectedDeedContainer = document.querySelector(".deed__selected-item");
 const closeOrderDialog = document.querySelector(".form__button--close-modal");
 const submitOrder = document.querySelector(".form__button--submit-form");
-const orderConfirmed = document.querySelector(".order-confirmed-modal");
-const orderConfirmedContent = document.querySelector(".order-confirmed__content");
+const orderConfirmedModal = document.querySelector(".order-confirmed-modal");
+const orderConfirmedContent = document.querySelector(
+    ".order-confirmed__content",
+);
 
 closeOrderDialog.addEventListener("click", () => {
     deedOrderDialog.close();
@@ -67,7 +69,13 @@ function renderDeeds(array) {
         deedPriceWrapper.append(deedPrice, deedPriceValue);
 
         // Appends all the wrappers and their content to the deed button element
-        deedList.append(deedIDWrapper, coordinatesWrapperX, coordinatesWrapperY, deedStatusWrapper, deedPriceWrapper);
+        deedList.append(
+            deedIDWrapper,
+            coordinatesWrapperX,
+            coordinatesWrapperY,
+            deedStatusWrapper,
+            deedPriceWrapper,
+        );
         deedList.classList.add("deed__details");
         deed.classList.add("deed__item");
         deed.append(deedList);
@@ -126,21 +134,45 @@ function renderSelectedDeedInModal(object) {
     deedPriceWrapper.append(deedPrice, deedPriceValue);
 
     // Appends all the wrappers and their content to the deed element in the modal
-    deedList.append(deedIDWrapper, coordinatesWrapperX, coordinatesWrapperY, deedStatusWrapper, deedPriceWrapper);
+    deedList.append(
+        deedIDWrapper,
+        coordinatesWrapperX,
+        coordinatesWrapperY,
+        deedStatusWrapper,
+        deedPriceWrapper,
+    );
     deedList.classList.add("deed__details");
     deed.classList.add("deed__item");
     deed.append(deedLabel, deedList);
     selectedDeedContainer.append(deed);
 }
 
-function renderOrderAfterSubmit() {
+function renderOrderAfterSubmit(order) {
     const orderConfirmedGreeting = document.createElement("h2");
-    orderConfirmedGreeting.textContent = `Thanks for your order, ${order.customerInfo.firstName}`;
+    orderConfirmedGreeting.textContent = `Thanks for your order, ${order.customerInfo.firstName} ${order.customerInfo.lastName}`;
     const orderConfirmedOrderID = document.createElement("p");
     orderConfirmedOrderID.textContent = `Heres your order ID: ${order.orderID}`;
-    orderConfirmedContent.append(orderConfirmedGreeting, orderConfirmedOrderID);
+    const dismissModalButton = document.createElement("button");
+    dismissModalButton.textContent = "Dismiss";
+    dismissModalButton.addEventListener("click", () => {
+        orderConfirmedModal.close();
+    });
 
-    orderConfirmed.showModal();
+    orderConfirmedContent.append(
+        orderConfirmedGreeting,
+        orderConfirmedOrderID,
+        dismissModalButton,
+    );
+}
+
+if (localStorage.getItem("confirmationKey")) {
+    orderConfirmedModal.showModal();
+    const orders = JSON.parse(localStorage.getItem("currentOrders"));
+    const confirmationID = JSON.parse(localStorage.getItem("confirmationKey"));
+    const order = orders.find((item) => item.orderID === confirmationID);
+
+    renderOrderAfterSubmit(order);
+    localStorage.removeItem("confirmationKey");
 }
 
 renderDeeds(deeds);
